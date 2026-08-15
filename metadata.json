@@ -1,0 +1,6 @@
+{
+  "name": "Blindfold Cube Master",
+  "description": "Interactive visual 3D tutorials, cycle tracing breakdowns, and memorization trainer for solving the Rubik's Cube blindfolded (3BLD).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
