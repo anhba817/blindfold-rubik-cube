@@ -18,3 +18,16 @@ View your app in AI Studio: https://ai.studio/apps/5c402520-9720-4f76-99be-fa5f9
 2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
 3. Run the app:
    `npm run dev`
+
+## Run with Docker
+
+Build and start the application on port 3101:
+
+```bash
+docker compose up --build
+```
+
+Then open http://localhost:3101. To enable the Gemini features, set
+`GEMINI_API_KEY` in your shell or in a local `.env` file before starting
+Compose. Without an API key, the application uses its built-in fallback
+responses.
